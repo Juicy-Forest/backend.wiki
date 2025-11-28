@@ -9,3 +9,5 @@
 - **Feature branches:** branch off of development and are used to work on individual features, they should be titled "feature/feature-name" and merged into only the development branch when completed.
 
 - **Hotfix branches:** when a hotfix has to take place, a branch for this is made titled "hotfix/hotfix-name", in which the issue is resolved. Hotfixes will only take place and be merged on the development branch, if the hotfix is essential to the development of a feature, it should be pulled into that feature after it has been fixed in the development branch. by fixing all issues of the versions of the development branch that are being merged into release, hotfixes won't have to take place on the release or main branches.
+
+<img width="1230" height="500" alt="image" src="https://github.com/user-attachments/assets/29678739-a9d2-4220-aab2-02393ec9aa41" />
